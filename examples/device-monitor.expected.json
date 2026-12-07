@@ -1,0 +1,7 @@
+[
+  {
+    "type": "Class",
+    "name": "DeviceMonitor",
+    "description": "Reads the latest device status."
+  }
+]
